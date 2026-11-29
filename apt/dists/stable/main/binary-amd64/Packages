@@ -1,17 +1,17 @@
 Package: paneldns-agent
 Architecture: amd64
-Version: 0.1.5
+Version: 0.1.10
 Priority: optional
 Section: net
 Maintainer: HostingSimple
-Installed-Size: 8128
-Recommends: acl
-Filename: pool/main/p/paneldns-agent/paneldns-agent_0.1.5_amd64.deb
-Size: 3512162
-MD5sum: d7339f38475255b853e3183e5c2afde2
-SHA1: ce55a8c12ae5de0af4c014a4aceda9c37a4d9b70
-SHA256: 10d730dd4f9b68feddb2465ea5957b08c7faf5e20d3be614b0be4ab452377c00
-SHA512: 298ec4fc3593a6e044e3c0c2774fa8a14a4f022e6c266f200e35d02b75f563edffed5264bc852abe71f040de1103999b47805dfe500d9568167866d2d819f9dd
+Installed-Size: 8362
+Depends: acl
+Filename: pool/main/p/paneldns-agent/paneldns-agent_0.1.10_amd64.deb
+Size: 3606792
+MD5sum: 33689153957c24b08b31cf48001f1d45
+SHA1: b471c14d45ddccbfbe060631884c855dac9e10cc
+SHA256: 471dfc0660d216ac0435171d655af924920b212444d819046adb0c529d84f15c
+SHA512: dd2b53524e60a93eaf4e1d522b3448d5c69fd0814dadd160d80e71206169a483c75b2ce258053d229d3e130d491c9684db4c7ce7cdcaec4a2aab0e34e910ae22
 Homepage: https://github.com/hostingsimple/paneldns-agent
 Description: PanelDNS agent for Panel Sync.
  Reads the zones of this server's own DNS (BIND or PowerDNS) and pushes
