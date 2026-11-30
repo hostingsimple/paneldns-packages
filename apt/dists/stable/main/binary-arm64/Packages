@@ -19,6 +19,25 @@ Description: PanelDNS agent for Panel Sync.
 
 Package: paneldns-agent
 Architecture: arm64
+Version: 0.1.13
+Priority: optional
+Section: net
+Maintainer: HostingSimple
+Installed-Size: 7818
+Depends: acl
+Filename: pool/main/p/paneldns-agent/paneldns-agent_0.1.13_arm64.deb
+Size: 3299234
+MD5sum: 3674dcd6216a106d97da8d8027a97fd5
+SHA1: d6ba276e8af547213a028303f64568ea8707ce03
+SHA256: ed6e2eefa84016c2b84055fbaaa69b9499ba17187e68a6cab58f411b08286037
+SHA512: 581de046c283ffb0ba9351498250c668b36b16cb6f73b68bc52267353301d1cd11c6ed32ec5f3301ac0ecdff99120254f18936f5c7b9eaba2da959a25166306a
+Homepage: https://github.com/hostingsimple/paneldns-agent
+Description: PanelDNS agent for Panel Sync.
+ Reads the zones of this server's own DNS (BIND or PowerDNS) and pushes
+ them, Ed25519-signed, to PanelDNS over HTTPS. It only connects out.
+
+Package: paneldns-agent
+Architecture: arm64
 Version: 0.1.6
 Priority: optional
 Section: net
