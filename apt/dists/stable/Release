@@ -1,29 +1,29 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Mon, 30 Nov 2026 12:40:07 +0000
-Valid-Until: Wed, 30 Dec 2026 12:40:07 UTC
+Date: Tue, 01 Dec 2026 08:01:26 +0000
+Valid-Until: Thu, 31 Dec 2026 08:01:26 UTC
 Description: PanelDNS agent packages
 Label: PanelDNS
 Origin: PanelDNS
 Suite: stable
 MD5Sum:
- 05bedffa2ad92d6d17b1392d909c6d69             3881 main/binary-amd64/Packages
- c27b4a5a7bc223bc18a4695108a8192d             1314 main/binary-amd64/Packages.gz
- 5772b010aba5ea9caa3ab34e8f4b8c94             3881 main/binary-arm64/Packages
- b9437cf13ae5388ede3dae64097d635c             1309 main/binary-arm64/Packages.gz
+ c7242db74faa7fc422dfff31e2442643             3881 main/binary-amd64/Packages
+ 3cc4b43d172a3b2c62f419aac298d940             1325 main/binary-amd64/Packages.gz
+ 53701892f2fd5b9846811a20174f689f             3881 main/binary-arm64/Packages
+ 909bec95a9abd1b5b0d283962ddc1f7d             1323 main/binary-arm64/Packages.gz
 SHA1:
- ae807bef0836802220b57bacebd7245ee85896de             3881 main/binary-amd64/Packages
- 2b6c394553ff3cca56ac4907592c2e8c1342f46f             1314 main/binary-amd64/Packages.gz
- 9e6b01092c9014325008a9057f13577eb25fef56             3881 main/binary-arm64/Packages
- bc261ca8e020b5687ca3d27f63c543d090f03293             1309 main/binary-arm64/Packages.gz
+ f5ba873a8f986ad0291a98ff4910d0478a9371ca             3881 main/binary-amd64/Packages
+ e54c030a52429e5451db29065184ed61139c0a23             1325 main/binary-amd64/Packages.gz
+ f5875f8f6bbb02bf394e1f990641b95ebfe76fc4             3881 main/binary-arm64/Packages
+ 2bdf878ab1e805bc9156ce6342cf091583669ebf             1323 main/binary-arm64/Packages.gz
 SHA256:
- 5e1c8d54b2e017f38d1a815b30419e909599c94d22a3b3d868ea58fcb2d72494             3881 main/binary-amd64/Packages
- 58d279b783aedf9cb8cb65f62fc679a90ff9ec88604a53fe0ea3db56968361c6             1314 main/binary-amd64/Packages.gz
- c4687b013cae6fe158f110a44e8ae0c6623ea27ac14f519ea882aa1d99eb9559             3881 main/binary-arm64/Packages
- bcd293b78daa814016096be5369b636154818d0abf02d39165f729215866e590             1309 main/binary-arm64/Packages.gz
+ d0b36a1150aff7ff831be15f26ad537ed099b8aef68b81cea8c360b0b178df34             3881 main/binary-amd64/Packages
+ fb20bf59c53a410803f52f37695fb0820a86fcbebb2f37ba6877169ffab29ed0             1325 main/binary-amd64/Packages.gz
+ ea1990bfd5ad5115b1211f7255a5f15d32fe7845661be66c4d0df2aaa4601d7e             3881 main/binary-arm64/Packages
+ 69563509f262d4d7fae2fc3b8fe915acf01457612f0eaa29ef5bd835ee701b86             1323 main/binary-arm64/Packages.gz
 SHA512:
- fb50e9de77214a5b9695a1dcd1c192e1123a1c66c7e48a7e5ffd28d68cf371d1c55c16ec5b6aacac29fb3617b2709f863af6c3667296fb4a1fbbca0d1818e6af             3881 main/binary-amd64/Packages
- f165fc5004b6fd7105a96b01a1d31a08e93bca45e6092e63b10f27b234f16da5ca7ded195d7621d7d594fb6e56bbe62f7fa38e9a2d34d48132d95e2b76d180e6             1314 main/binary-amd64/Packages.gz
- 44876df6254ea2a26965fa17a04672b0a5d1052df9be767ef749d6bef94f71cc04a92ae2fd0c991a4fbca44b282a75d8d436a8eb3f064f616f3967013de9eb97             3881 main/binary-arm64/Packages
- 188222bf3f19150c5a715f444bbebc982e6966d3b3f3e15036627de07f64f11bcf2155cb5f32da237138361eb14e1f4928c66d7c0b1b141d80aa169a9fbf00fa             1309 main/binary-arm64/Packages.gz
+ ae58e956582d4e05ca3da73b08b60019e93d70098839bc422ba950ede554a2f1d68fc0d82f402dadc8aae9e06e1cc061b032826bbf31f4926f23e4e96a7c7bf3             3881 main/binary-amd64/Packages
+ af593f2cfe09f78f1a7aa853804c79066e3a5dd710b3c993d9a4a741076530526e7eb536da3d6ffdd99f5ba5cf2ffc52bc5af979a33d3a44ae124bdbe3bcfd67             1325 main/binary-amd64/Packages.gz
+ 1d309b26b37f9cdfd1419286107caad265d37faf694e59a97d4c111c60331ae6c65b5e54eadab00400ec9745b7116e59da40a5d531244a9907b716ac45463a62             3881 main/binary-arm64/Packages
+ 680cde37c0753f592b563f4cf5719338609bb9f6f949b9e2824f63a6e8b05a6493a21ef0c6543ec0075c474f29cb3cb4f36fd88dcf68b34d90dca7c4e482a900             1323 main/binary-arm64/Packages.gz
