@@ -57,25 +57,6 @@ Description: PanelDNS agent for Panel Sync.
 
 Package: paneldns-agent
 Architecture: amd64
-Version: 0.1.8
-Priority: optional
-Section: net
-Maintainer: HostingSimple
-Installed-Size: 8150
-Depends: acl
-Filename: pool/main/p/paneldns-agent/paneldns-agent_0.1.8_amd64.deb
-Size: 3518760
-MD5sum: 39af936d96bbda01cc829534f2e3aae9
-SHA1: ef9fca618938a52653425f09ffb121a2aa86457e
-SHA256: 6262485e7f8f98204b2caedd312ea4613a34c829702965b3c2453c9c85bde6cc
-SHA512: 29281ee5c54ea2beb9b0ea233ca9c2576f3d5ff204044bacdb62d2723ea6bdb35afbc77d4ae5861dfb117a25e2925e3a15179ae6f3650ee25283738ee7c8869c
-Homepage: https://github.com/hostingsimple/paneldns-agent
-Description: PanelDNS agent for Panel Sync.
- Reads the zones of this server's own DNS (BIND or PowerDNS) and pushes
- them, Ed25519-signed, to PanelDNS over HTTPS. It only connects out.
-
-Package: paneldns-agent
-Architecture: amd64
 Version: 1.0.0
 Priority: optional
 Section: net
@@ -88,6 +69,25 @@ MD5sum: 2fb06af2b2dacb16caae0c5aa3fa6143
 SHA1: c646044e0166d2efc14ca3953a61deba7ea0b734
 SHA256: 7ab42602645ba7c39b3a0d727ace20a27c854a99e196cfbb3e7767d05336580e
 SHA512: 7a16e4a4488cd716344ef3ebeed203a27b649a4660241c90a5758499340eaf8cc9a8ab685d39bd9f972b2d790f83bac9480275dcbf28670416b53df91363f9f4
+Homepage: https://github.com/hostingsimple/paneldns-agent
+Description: PanelDNS agent for Panel Sync.
+ Reads the zones of this server's own DNS (BIND or PowerDNS) and pushes
+ them, Ed25519-signed, to PanelDNS over HTTPS. It only connects out.
+
+Package: paneldns-agent
+Architecture: amd64
+Version: 1.0.1
+Priority: optional
+Section: net
+Maintainer: HostingSimple
+Installed-Size: 8669
+Depends: acl
+Filename: pool/main/p/paneldns-agent/paneldns-agent_1.0.1_amd64.deb
+Size: 3728972
+MD5sum: cc4ccd3b0eb3d5152395a2e200bb6357
+SHA1: 6936ee5789112ad9ab388c6d2448b487ab351234
+SHA256: fd47b1dbe6e8ddaa0412a7fa6520743949d07c064118268bd299ec3e891714e1
+SHA512: 20f4b73e16bc12dedcb76643b9efab729f91f2b46fc0e10d03f71519006f65c1a0906072ee5fc8d6631a5573f62cbf3df3ea56cf09226f7d00a23fe55dba8b8b
 Homepage: https://github.com/hostingsimple/paneldns-agent
 Description: PanelDNS agent for Panel Sync.
  Reads the zones of this server's own DNS (BIND or PowerDNS) and pushes
