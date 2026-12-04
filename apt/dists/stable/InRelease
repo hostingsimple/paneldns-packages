@@ -4,8 +4,8 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Tue, 01 Dec 2026 08:01:26 +0000
-Valid-Until: Thu, 31 Dec 2026 08:01:26 UTC
+Date: Fri, 04 Dec 2026 01:27:59 +0000
+Valid-Until: Sun, 03 Jan 2027 01:27:59 UTC
 Description: PanelDNS agent packages
 Label: PanelDNS
 Origin: PanelDNS
@@ -32,8 +32,8 @@ SHA512:
  680cde37c0753f592b563f4cf5719338609bb9f6f949b9e2824f63a6e8b05a6493a21ef0c6543ec0075c474f29cb3cb4f36fd88dcf68b34d90dca7c4e482a900             1323 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTwdt9pIv0brE9RWMV+BkMDrVK0pgUCaw5+1gAKCRB+BkMDrVK0
-pvhIAQCIFCGdPUDCRUFCniHsD64cFK+0NbAAVxOKsXBN2WlPuAD7B9rm90S9i/2e
-Yx/YGl9m31fRhdEx0rickS3ghe//lQE=
-=zpbo
+iHUEARYKAB0WIQTwdt9pIv0brE9RWMV+BkMDrVK0pgUCaxIXHwAKCRB+BkMDrVK0
+ponBAQDCzEgkRMRxyflLgbMLrggmVF9x/eX+YG7nQCO3AnA91AEAjnxRy4QP9Eik
+FLe2GQfDXpsKaAXaDh8cQoUpqkN0mgY=
+=hfK1
 -----END PGP SIGNATURE-----
